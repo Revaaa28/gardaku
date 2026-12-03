@@ -54,7 +54,14 @@
 
   /* ---------- hero ---------- */
   .hero{padding:56px 22px 30px;text-align:center;position:relative}
-  .hero .logo-big{width:104px;height:104px;border-radius:24px;box-shadow:0 18px 50px rgba(14,42,56,.22)}
+  .hero .logo-big{width:104px;height:104px;border-radius:24px;box-shadow:0 18px 50px rgba(14,42,56,.22);
+    animation:logoIn .8s cubic-bezier(.22,.7,.25,1) both}
+  @keyframes logoIn{from{opacity:0;transform:translateY(16px) scale(.9)}to{opacity:1;transform:none}}
+  .wordmark .wl{display:inline-block;opacity:0;animation:letterIn .5s cubic-bezier(.22,.7,.25,1) both;animation-delay:calc(.25s + var(--i)*.06s)}
+  @keyframes letterIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  .promise{animation:fadeUp .7s .8s cubic-bezier(.22,.7,.25,1) both}
+  .chips{animation:fadeUp .7s .95s cubic-bezier(.22,.7,.25,1) both}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
   h1.wordmark{
     font-family:'Archivo',sans-serif;
     font-size:clamp(52px,10vw,96px);font-weight:900;letter-spacing:.05em;
@@ -230,6 +237,7 @@
     .rv{opacity:1;transform:none;transition:none}
     html{scroll-behavior:auto}
     .stage-caption .dot{animation:none}
+    .hero .logo-big,.wordmark .wl,.promise,.chips{animation:none;opacity:1;transform:none}
   }
 </style>
 </head>
@@ -249,7 +257,7 @@
 <!-- ============ HERO ============ -->
 <div class="hero wrap">
   <img class="logo-big" src="assets/logo.svg" alt="GARDAKU logo — a vault dial with a gold needle">
-  <h1 class="wordmark">GARDA<span class="gold">KU</span></h1>
+  <h1 class="wordmark" aria-label="GARDAKU"><span aria-hidden="true"><span class="wl" style="--i:0">G</span><span class="wl" style="--i:1">A</span><span class="wl" style="--i:2">R</span><span class="wl" style="--i:3">D</span><span class="wl" style="--i:4">A</span><span class="wl gold" style="--i:5">K</span><span class="wl gold" style="--i:6">U</span></span></h1>
   <p class="promise">Set your limit once. GARDAKU <strong>watches your vault day and night</strong> — and the moment someone tries to take too much, it <strong>locks the vault</strong> and moves what is left to safety.</p>
   <div class="chips">
     <span class="chip">Built for the <b>Reactive Omni Buildathon</b></span>
