@@ -212,13 +212,12 @@
   .tech p b{color:var(--petrol)}
 
   /* video */
-  .video-panel{
-    margin:36px auto 0;max-width:820px;border:1.5px dashed rgba(224,168,28,.45);
-    border-radius:24px;padding:54px 24px;text-align:center;background:rgba(255,255,255,.65);
+  .video-frame{
+    margin:36px auto 0;max-width:820px;aspect-ratio:16/9;border-radius:24px;overflow:hidden;
+    border:1px solid var(--line);box-shadow:0 24px 60px rgba(14,42,56,.25);background:#000;
   }
-  .video-panel img{width:84px;height:84px;border-radius:18px}
-  .video-panel .t{font-family:'Archivo',sans-serif;font-size:22px;font-weight:700;margin-top:18px}
-  .video-panel .s{color:var(--paper-dim);font-size:15.5px;margin-top:6px}
+  .video-frame iframe{width:100%;height:100%;border:0;display:block}
+  .video-note{text-align:center;color:var(--paper-dim);font-size:15.5px;margin-top:16px}
 
   /* footer */
   footer{
@@ -412,12 +411,10 @@
 <section class="wrap rv" id="demo">
   <div class="kicker">Watch</div>
   <h2>See it happen</h2>
-  <!-- VIDEO EMBED -->
-  <div class="video-panel">
-    <img src="assets/logo.svg" alt="GARDAKU logo">
-    <div class="t">Demo video</div>
-    <div class="s">The full live run, in about two minutes. Coming soon.</div>
+  <div class="video-frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/svWmjqI6Izw" title="GARDAKU — demo video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
   </div>
+  <p class="video-note">The full live run, in about two minutes — the same run proven on-chain above.</p>
 </section>
 
 <!-- ============ FOOTER ============ -->

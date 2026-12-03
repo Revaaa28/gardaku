@@ -1,6 +1,8 @@
-# 🛡️ Guardian Angel — the anti-drain wallet
+<img src="logo.svg" width="120" alt="GARDAKU logo">
 
-**Set it once, and your vault defends itself.** Guardian Angel is an always-on,
+# GARDAKU — the vault that guards itself
+
+**Set it once, and your vault defends itself.** GARDAKU is an always-on,
 fully autonomous wallet guardian built on **Reactive Network (Omni)**: a reactive
 smart contract on the **Lasna** testnet watches every outbound transfer from a
 vault on **Base Sepolia**. The moment a single transfer exceeds the cap you set,
@@ -12,6 +14,9 @@ no bot to keep alive. You set the rules once; the network does the rest.
 > **Set It and Forget It**. The full loop — origin event → reactive evaluation →
 > callback → freeze & sweep — has already executed live on testnet; the proof
 > transactions are linked below.
+>
+> **Website:** https://revaaa28.github.io/gardaku/ ·
+> **Demo video (2:12):** https://www.youtube.com/watch?v=svWmjqI6Izw
 
 ---
 
