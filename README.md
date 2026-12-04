@@ -16,7 +16,7 @@ no bot to keep alive. You set the rules once; the network does the rest.
 > transactions are linked below.
 >
 > **Website:** https://revaaa28.github.io/gardaku/ ·
-> **Demo video (2:12):** https://www.youtube.com/watch?v=svWmjqI6Izw
+> **Demo video (2:01):** https://www.youtube.com/watch?v=EfeXg4DaAL8
 
 ---
 
